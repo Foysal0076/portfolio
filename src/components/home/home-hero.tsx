@@ -42,7 +42,7 @@ const HomeHero = () => {
           I&apos;m a software engineer specializing in building exceptional
           digital experiences. Currently, I&apos;m focused on building
           accessible, human-centered products at{' '}
-          <span className='text-primary'>Staff Asia</span> .
+          <a className='text-primary' href='https://strativ.se/en/' target='_blank' rel='noopener noreferrer'>Strativ</a>
         </motion.p>
         <motion.a
           variants={fadeInDown}
