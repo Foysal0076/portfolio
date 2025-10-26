@@ -6,5 +6,5 @@ export const myInformation = {
   twitter: 'https://x.com/foysal0075',
   facebook: 'https://www.facebook.com/diufoysal',
   resumeUrl:
-    'https://drive.google.com/file/d/1YGJzT2VW6g2dNkZsqJJ82_MwvypOpKzn/view?usp=sharing',
+    'https://drive.google.com/file/d/1E7g-1XfOOQlbSQmjsEqWF3uCqCJ-QzP8/view?usp=sharing',
 }
